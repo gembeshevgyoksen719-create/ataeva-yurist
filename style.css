@@ -805,3 +805,49 @@ h2 {
   .price-row { font-size: 16px; }
   .footer-inner { flex-direction: column; align-items: flex-start; }
 }
+
+/* Centered large footer logo */
+footer.footer {
+  padding: 56px 0 40px;
+}
+
+footer.footer .footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+
+footer.footer .footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+}
+
+footer.footer .footer-crest {
+  width: 180px;
+  height: 180px;
+  display: block;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+footer.footer .footer-crest img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.36);
+  display: block;
+}
+
+@media (max-width: 640px) {
+  footer.footer .footer-crest {
+    width: 140px;
+    height: 140px;
+  }
+}
